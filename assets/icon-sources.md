@@ -1,10 +1,12 @@
-# Technology icon sources
+# Icon sources
 
 - Python, MATLAB, NumPy, Blender, OpenCV, PyTorch, Playwright and Git icons are from [Devicon](https://github.com/devicons/devicon), under the MIT license below.
 - The Ultralytics mark used for YOLO is from [Simple Icons](https://github.com/simple-icons/simple-icons/blob/develop/icons/ultralytics.svg), published under [CC0 1.0](https://github.com/simple-icons/simple-icons/blob/develop/LICENSE), and recolored to match the profile.
 - The Simulink mark is from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Simulink_Logo_(non-wordmark).png), attributed to MathWorks and marked public domain on the source page.
 
-The logos identify the respective technologies. All trademarks belong to their respective owners.
+The university emblem is adapted in color and cropped from the [official Kaluga branch website](https://kf.bmstu.ru/).
+
+The logos identify the respective technologies and institution. All trademarks belong to their respective owners.
 
 ## Devicon license
 
