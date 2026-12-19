@@ -16,4 +16,6 @@
 
 ## Стек
 
-`Python` `MATLAB` `Simulink` `OpenCV` `YOLO` `PyTorch` `NumPy` `Blender` `Playwright` `Git`
+<p align="center">
+  <img src="assets/tech-stack.png" alt="Python, MATLAB, Simulink, NumPy, Blender, OpenCV, YOLO, PyTorch, Playwright, Git" width="100%">
+</p>
